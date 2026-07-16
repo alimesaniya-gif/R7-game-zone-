@@ -1,0 +1,6 @@
+{
+  "name": "R7 Game Zone",
+  "description": "Smart Portal for 1000+ games. Enjoy a native experience with hero sliders, daily picks, and a floating game controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
